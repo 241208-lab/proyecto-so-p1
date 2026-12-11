@@ -1,0 +1,14 @@
+[Unit]
+Description=P1 - Microservicio SO Control de Recursos con cgroups v2 (Puertos 3005 y 3006)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/proyecto-so-p1/src
+ExecStart=/usr/bin/python3 /opt/proyecto-so-p1/src/app.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
